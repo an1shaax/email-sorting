@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+
+myenv/
+
+credentials.json
+token.json
+
+.DS_Store
